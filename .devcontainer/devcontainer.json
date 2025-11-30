@@ -1,0 +1,12 @@
+{
+  "name": "Claude Proxy Codespace",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "postStartCommand": "nohup node /workspaces/codespaces-blank/proxy-server.js > /tmp/proxy.log 2>&1 &",
+  "forwardPorts": [8888],
+  "portsAttributes": {
+    "8888": {
+      "label": "Claude Proxy",
+      "onAutoForward": "silent"
+    }
+  }
+}
